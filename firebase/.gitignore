@@ -1,0 +1,9 @@
+node_modules/
+*-debug.log
+*.log
+.firebase/
+__pycache__/
+.env
+.env.*
+service-account*.json
+*-adminsdk-*.json

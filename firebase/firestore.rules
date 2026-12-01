@@ -1,0 +1,327 @@
+rules_version = '2';
+
+// Règles de sécurité FloodCi : traduction du contrat INT01 v0.2, §3.
+// Seules ces règles protègent les données (ENF05) : les droits affichés
+// dans l'application et le tableau de bord ne sont qu'un confort.
+//
+// Écarts provisoires tant que le forfait Blaze n'est pas pris (pas de
+// fonctions serveur), signalés dans le contrat §6 :
+//  - `journal` : le personnel ajoute ses propres lignes (jamais de
+//    modification ni de suppression) ; plus tard, seules les fonctions.
+//  - `capteurs` : l'empreinte de clé ne peut pas être cachée champ par
+//    champ ; elle est interdite dans `capteurs` et ira dans une collection
+//    lue par le serveur seul.
+//
+// Le premier compte administrateur se crée à la main dans la console
+// (document comptes/{uid}), les règles ne s'appliquant pas à la console.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------- Qui est connecté ----------
+
+    function connecte() {
+      return request.auth != null;
+    }
+
+    function compte() {
+      return get(/databases/$(database)/documents/comptes/$(request.auth.uid)).data;
+    }
+
+    // Personnel : un compte actif dans `comptes`. Un habitant anonyme n'en a pas.
+    function personnel() {
+      return connecte()
+        && exists(/databases/$(database)/documents/comptes/$(request.auth.uid))
+        && compte().actif == true;
+    }
+
+    function role(r) {
+      return personnel() && compte().role == r;
+    }
+
+    function admin() {
+      return role('administrateur');
+    }
+
+    // Peut valider, rejeter et transmettre (modérateur ou administrateur).
+    function moderation() {
+      return role('moderateur') || admin();
+    }
+
+    // Compte technique de l'agent IA (Hermes) : il dépose des brouillons de
+    // vigilance et rien d'autre. Il ne lit rien d'interne et ne publie jamais.
+    function agentImport() {
+      return role('agent_import');
+    }
+
+    // Une personne du personnel (pas le compte de l'agent IA).
+    function humain() {
+      return personnel() && compte().role != 'agent_import';
+    }
+
+    // Personnel de l'équipe (lit tout ce qui est interne). Un service
+    // partenaire n'en fait pas partie : il ne voit que ses demandes.
+    function equipe() {
+      return humain() && compte().role != 'service_partenaire';
+    }
+
+    function seulsChamps(champs) {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(champs);
+    }
+
+    function chaineNonVide(v) {
+      return v is string && v.trim().size() > 0;
+    }
+
+    // ---------- Signalements (§2.1, §2.9) ----------
+
+    match /signalements/{id} {
+
+      function creationHabitantValide() {
+        let d = request.resource.data;
+        return connecte()
+          && d.keys().hasOnly(['id', 'type', 'details', 'position', 'zone_id', 'cree_le', 'recu_le',
+                               'appareil', 'photo', 'statut', 'confirmations'])
+          && d.keys().hasAll(['id', 'type', 'details', 'position', 'zone_id', 'cree_le', 'recu_le',
+                              'appareil', 'statut', 'confirmations'])
+          && d.id == id
+          && d.appareil == request.auth.uid
+          && d.type in ['ouvrage', 'repere', 'situation', 'assistance']
+          && d.details is map
+          && d.position is latlng
+          && chaineNonVide(d.zone_id)
+          && d.cree_le is timestamp
+          && d.cree_le <= request.time + duration.value(5, 'm')
+          && d.recu_le == request.time
+          && d.statut == 'en_attente'
+          && d.confirmations == 0
+          && (!('photo' in d) || d.photo == null || d.photo == 'photos/' + id + '.jpg');
+      }
+
+      // Visible par tous les habitants : validé et jamais une demande d'aide (RM05).
+      function public() {
+        return resource.data.statut == 'valide'
+          && resource.data.type in ['ouvrage', 'repere', 'situation'];
+      }
+
+      function servicePartenaire() {
+        return role('service_partenaire') && resource.data["service"] == compte()["service"];
+      }
+
+      allow read: if (connecte() && resource.data.appareil == request.auth.uid)
+        || (connecte() && public())
+        || moderation()
+        || role('agent_collectivite')
+        || (role('gestionnaire_site') && resource.data.type == 'assistance')
+        || servicePartenaire();
+
+      allow create: if creationHabitantValide();
+
+      // Modération : valider, rejeter, fusionner, transmettre (étapes 2 et 3).
+      allow update: if moderation()
+        && seulsChamps(['statut', 'parent_id', 'traite_le', 'traite_par',
+                        'service', 'suivi', 'transmis_le', 'transmis_par'])
+        && request.resource.data.statut in ['en_attente', 'valide', 'rejete', 'fusionne']
+        && (!('traite_par' in request.resource.data) || request.resource.data.traite_par == null
+            || request.resource.data.traite_par == request.auth.uid)
+        && (
+          // Pas de transmission dans cette écriture : ni service ni suivi ne bougent.
+          !request.resource.data.diff(resource.data).affectedKeys()
+              .hasAny(['service', 'suivi', 'transmis_le', 'transmis_par'])
+          // Transmission : demande validée, service connu, suivi « transmis ».
+          || (request.resource.data.statut == 'valide'
+              && request.resource.data["service"] in ['gspm', 'onpc', 'mairie', 'samu', 'police']
+              && request.resource.data.suivi == 'transmis'
+              && request.resource.data.transmis_par == request.auth.uid
+              && request.resource.data.transmis_le == request.time)
+        );
+
+      // Service partenaire : seulement le suivi, dans l'ordre (étapes 4 et 5).
+      allow update: if servicePartenaire()
+        && seulsChamps(['suivi', 'suivi_maj_le'])
+        && request.resource.data.suivi_maj_le == request.time
+        && ((resource.data.suivi == 'transmis' && request.resource.data.suivi == 'pris_en_charge')
+            || (resource.data.suivi == 'pris_en_charge' && request.resource.data.suivi == 'resolu'));
+
+      allow delete: if admin();
+
+      // Une seule confirmation par appareil : l'identifiant est l'uid (T02).
+      match /confirmations/{appareil} {
+        allow read: if equipe();
+        allow create: if connecte()
+          && appareil == request.auth.uid
+          && request.resource.data.keys().hasOnly(['cree_le'])
+          && request.resource.data.cree_le == request.time
+          && get(/databases/$(database)/documents/signalements/$(id)).data.statut == 'valide'
+          && get(/databases/$(database)/documents/signalements/$(id)).data.type in ['ouvrage', 'repere', 'situation']
+          && get(/databases/$(database)/documents/signalements/$(id)).data.appareil != request.auth.uid;
+        allow delete: if admin();
+      }
+    }
+
+    // ---------- Ouvrages (§2.2, RM06) ----------
+
+    match /ouvrages/{id} {
+      function passage(de, vers) {
+        return resource.data.statut_traitement == de && request.resource.data.statut_traitement == vers;
+      }
+
+      allow read: if true;
+      allow create, delete: if admin();
+
+      // L'administrateur fait tout ; le modérateur transmet et vérifie.
+      allow update: if admin()
+        || (role('moderateur')
+            && seulsChamps(['statut_traitement', 'maj_le'])
+            && (passage('signale', 'transmis') || passage('cure', 'verifie')));
+
+      // L'agent cure, et seulement dans ses quartiers.
+      allow update: if role('agent_collectivite')
+        && resource.data.zone_id in compte().zones
+        && passage('transmis', 'cure')
+        && seulsChamps(['statut_traitement', 'etat', 'date_dernier_curage', 'maj_le'])
+        && request.resource.data.etat == 'bon';
+
+      match /historique/{entree} {
+        allow read: if true;
+        allow create: if admin() || role('moderateur')
+          || (role('agent_collectivite')
+              && get(/databases/$(database)/documents/ouvrages/$(id)).data.zone_id in compte().zones);
+      }
+    }
+
+    // ---------- Vigilances et épisodes (§2.3, §2.4) ----------
+
+    match /vigilances/{id} {
+      allow read: if true;
+      // Seul l'administrateur publie, avec la référence du bulletin (RM01, RM03, RM04).
+      allow create: if admin()
+        && request.resource.data.niveau in ['jaune', 'orange', 'rouge']
+        && chaineNonVide(request.resource.data.reference_bulletin)
+        && request.resource.data.zones is list && request.resource.data.zones.size() > 0
+        && request.resource.data.fin > request.resource.data.debut
+        && request.resource.data.auteur == request.auth.uid;
+    }
+
+    // Brouillons préparés par l'agent IA à partir d'un bulletin SODEXAM.
+    // Invisibles des habitants ; l'administrateur les relit, publie la
+    // vigilance lui-même (règle ci-dessus) puis marque le brouillon traité.
+    match /brouillons_vigilance/{id} {
+      function brouillonValide() {
+        let d = request.resource.data;
+        return d.keys().hasOnly(['niveau', 'phenomene', 'zones', 'debut', 'fin', 'reference_bulletin',
+                                 'source', 'extrait', 'statut', 'cree_le', 'cree_par'])
+          && d.keys().hasAll(['niveau', 'zones', 'debut', 'fin', 'source', 'statut', 'cree_le', 'cree_par'])
+          && d.niveau in ['jaune', 'orange', 'rouge']
+          && d.zones is list && d.zones.size() > 0 && d.zones.size() <= 13
+          && d.debut is timestamp && d.fin is timestamp && d.fin > d.debut
+          && (!('phenomene' in d) || (d.phenomene is string && d.phenomene.size() <= 120))
+          && (!('reference_bulletin' in d) || (d.reference_bulletin is string && d.reference_bulletin.size() <= 120))
+          && chaineNonVide(d.source) && d.source.size() <= 300
+          && (!('extrait' in d) || (d.extrait is string && d.extrait.size() <= 4000))
+          && d.statut == 'a_valider'
+          && d.cree_le == request.time
+          && d.cree_par == request.auth.uid;
+      }
+
+      allow read: if admin();
+      allow create: if (agentImport() || admin()) && brouillonValide();
+      // Traité une seule fois : publié (avec la vigilance créée) ou écarté.
+      allow update: if admin()
+        && resource.data.statut == 'a_valider'
+        && request.resource.data.statut in ['publie', 'ecarte']
+        && seulsChamps(['statut', 'traite_le', 'traite_par', 'vigilance_id'])
+        && request.resource.data.traite_par == request.auth.uid
+        && request.resource.data.traite_le == request.time;
+      allow delete: if admin();
+    }
+
+    match /episodes/{id} {
+      allow read: if true;
+      allow write: if admin();
+    }
+
+    // ---------- Abris (§2.5) ----------
+
+    match /abris/{id} {
+      allow read: if true;
+      allow write: if admin() && chaineNonVide(request.resource.data.designe_par);
+      allow delete: if admin();
+      // Le gestionnaire met à jour son site : ouverture, occupation, besoins.
+      allow update: if role('gestionnaire_site')
+        && compte().site_id == id
+        && seulsChamps(['ouvert', 'occupation', 'besoins', 'maj_le'])
+        && request.resource.data.occupation is int
+        && request.resource.data.occupation >= 0
+        && request.resource.data.occupation <= resource.data.capacite;
+    }
+
+    // ---------- Contenus (§2.6) ----------
+
+    match /zones/{id} {
+      allow read: if true;
+      allow write: if admin();
+    }
+
+    match /consignes/{id} {
+      allow read: if true;
+      allow delete: if admin();
+      // Pas de consigne sans source officielle (PR07).
+      allow create, update: if admin() && chaineNonVide(request.resource.data.source);
+    }
+
+    match /numeros_urgence/{id} {
+      allow read: if true;
+      allow delete: if admin();
+      // Un numéro vide ne peut pas être marqué vérifié.
+      allow create, update: if admin()
+        && (request.resource.data.verifie_le == null || chaineNonVide(request.resource.data.numero));
+    }
+
+    // Écrites par une fonction planifiée.
+    match /previsions/{zone} {
+      allow read: if true;
+    }
+
+    // ---------- Capteurs et alertes (§2.10 à §2.12) ----------
+
+    match /capteurs/{id} {
+      allow read: if true;
+      allow delete: if admin();
+      allow create, update: if admin() && !('cle_empreinte' in request.resource.data);
+
+      // Écrites uniquement par la fonction `recevoirMesure`.
+      match /mesures/{mesure} {
+        allow read: if true;
+      }
+    }
+
+    match /alertes/{id} {
+      allow read: if resource.data.statut == 'publiee' || humain();
+      // Créées par le serveur ; l'administrateur publie ou écarte (RM13).
+      allow update: if admin()
+        && resource.data.statut == 'a_valider'
+        && request.resource.data.statut in ['publiee', 'ecartee']
+        && seulsChamps(['statut', 'traite_le', 'traite_par', 'message'])
+        && request.resource.data.traite_par == request.auth.uid
+        && (request.resource.data.statut == 'ecartee' || chaineNonVide(request.resource.data.message));
+    }
+
+    // ---------- Personnel et journal (§2.7, §2.8) ----------
+
+    match /comptes/{uid} {
+      allow read: if (connecte() && request.auth.uid == uid) || admin();
+      allow write: if admin();
+    }
+
+    match /journal/{id} {
+      allow read: if equipe();
+      // Provisoire (voir en tête) : ajout seulement, au nom de son auteur.
+      allow create: if humain()
+        && request.resource.data.auteur == request.auth.uid
+        && request.resource.data.date == request.time;
+    }
+
+    // Tout le reste est fermé.
+  }
+}
