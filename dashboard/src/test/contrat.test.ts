@@ -6,10 +6,10 @@ import { etatDemo } from '../donnees/etat';
 
 /** Le même fichier que lisent les tests de l'app Flutter (../floodci). */
 // Vitest se lance depuis le dossier dashboard ; floodci est le dossier voisin.
-const chemin = resolve(process.cwd(), '../floodci/docs/contrat-valeurs.json');
+const chemin = resolve(process.cwd(), '../firebase/contrat-valeurs.json');
 const reference = JSON.parse(readFileSync(chemin, 'utf-8')) as Record<string, unknown>;
 
-describe('INT01 : le tableau de bord suit exactement docs/contrat-valeurs.json', () => {
+describe('INT01 : le tableau de bord suit exactement firebase/contrat-valeurs.json', () => {
   for (const [cle, valeur] of Object.entries(VALEURS)) {
     it(cle, () => expect(valeur).toEqual(reference[cle]));
   }

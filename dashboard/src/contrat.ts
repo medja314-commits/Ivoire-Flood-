@@ -1,5 +1,5 @@
 /**
- * Contrat d'échange avec Firebase — recopie de `floodci/docs/contrat-int01.md`
+ * Contrat d'échange avec Firebase — recopie de `floodci/docs/contrat-int01.md` (branche mobile)
  * (carte Trello INT01). Les noms de champs et les valeurs sont ceux stockés dans
  * Firestore : ils doivent rester identiques à `floodci/lib/data/contrat.dart`.
  * Toute modification se fait d'abord dans le document, puis des deux côtés.
@@ -9,7 +9,7 @@
 
 /**
  * Valeurs autorisées : de vraies listes (comparées par les tests à
- * `floodci/docs/contrat-valeurs.json`), d'où sont déduits les types.
+ * `firebase/contrat-valeurs.json`), d'où sont déduits les types.
  */
 import { QUARTIERS } from './donnees/quartiers';
 
