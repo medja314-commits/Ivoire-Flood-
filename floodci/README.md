@@ -35,7 +35,6 @@ lib/
   features/              un dossier par écran
 assets/fonts/            Atkinson Hyperlegible (licence OFL, voir OFL.txt)
 docs/                    contrat d'échange avec la base (INT01), valeurs, liste des quartiers (OSM)
-maquettes/               maquettes de départ
 test/                    tests (widgets et logique)
 ```
 
