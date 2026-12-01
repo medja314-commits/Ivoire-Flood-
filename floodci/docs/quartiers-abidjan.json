@@ -1,0 +1,2301 @@
+{
+ "source": "OpenStreetMap (© contributeurs OpenStreetMap, licence ODbL), lieux place=suburb/quarter/neighbourhood des 13 communes du District d'Abidjan, extrait le 24/11/2026. Positions approximatives (point central du quartier). Zones pilotes (Gesco, Banco, Riviera) : position de démonstration, alignée sur les données de démo (ouvrages, capteurs).",
+ "quartiers": [
+  {
+   "code": "abbe_broukoi",
+   "nom": "Abbé-Broukoi",
+   "commune": "Abobo",
+   "lat": 5.44704,
+   "lon": -4.0627,
+   "pilote": false
+  },
+  {
+   "code": "abobo",
+   "nom": "Abobo",
+   "commune": "Abobo",
+   "lat": 5.42632,
+   "lon": -4.02022,
+   "pilote": false
+  },
+  {
+   "code": "abobo_baoule",
+   "nom": "Abobo Baoulé",
+   "commune": "Abobo",
+   "lat": 5.43429,
+   "lon": -3.99602,
+   "pilote": false
+  },
+  {
+   "code": "abobo_te",
+   "nom": "Abobo Té",
+   "commune": "Abobo",
+   "lat": 5.40569,
+   "lon": -3.99682,
+   "pilote": false
+  },
+  {
+   "code": "aboua",
+   "nom": "Aboua",
+   "commune": "Abobo",
+   "lat": 5.4473,
+   "lon": -4.07815,
+   "pilote": false
+  },
+  {
+   "code": "agbekoi",
+   "nom": "Agbekoi",
+   "commune": "Abobo",
+   "lat": 5.43716,
+   "lon": -4.0046,
+   "pilote": false
+  },
+  {
+   "code": "aman",
+   "nom": "Aman",
+   "commune": "Abobo",
+   "lat": 5.44444,
+   "lon": -4.07883,
+   "pilote": false
+  },
+  {
+   "code": "anador",
+   "nom": "Anador",
+   "commune": "Abobo",
+   "lat": 5.41078,
+   "lon": -4.01425,
+   "pilote": false
+  },
+  {
+   "code": "anonkoua",
+   "nom": "Anonkoua",
+   "commune": "Abobo",
+   "lat": 5.43418,
+   "lon": -4.04845,
+   "pilote": false
+  },
+  {
+   "code": "atsin",
+   "nom": "Atsin",
+   "commune": "Abobo",
+   "lat": 5.44956,
+   "lon": -4.08182,
+   "pilote": false
+  },
+  {
+   "code": "belleville",
+   "nom": "Belleville",
+   "commune": "Abobo",
+   "lat": 5.43196,
+   "lon": -3.99458,
+   "pilote": false
+  },
+  {
+   "code": "biabou",
+   "nom": "Biabou",
+   "commune": "Abobo",
+   "lat": 5.4404,
+   "lon": -3.98388,
+   "pilote": false
+  },
+  {
+   "code": "boussake",
+   "nom": "Boussake",
+   "commune": "Abobo",
+   "lat": 5.45484,
+   "lon": -4.04057,
+   "pilote": false
+  },
+  {
+   "code": "broukoua",
+   "nom": "Broukoua",
+   "commune": "Abobo",
+   "lat": 5.45269,
+   "lon": -4.06585,
+   "pilote": false
+  },
+  {
+   "code": "cobakro",
+   "nom": "Cobakro",
+   "commune": "Abobo",
+   "lat": 5.44913,
+   "lon": -4.08384,
+   "pilote": false
+  },
+  {
+   "code": "djibi_village",
+   "nom": "Djibi Village",
+   "commune": "Abobo",
+   "lat": 5.45613,
+   "lon": -3.97275,
+   "pilote": false
+  },
+  {
+   "code": "kennedy",
+   "nom": "Kennedy",
+   "commune": "Abobo",
+   "lat": 5.41948,
+   "lon": -4.00835,
+   "pilote": false
+  },
+  {
+   "code": "kouadjo_kouakou",
+   "nom": "Kouadjo Kouakou",
+   "commune": "Abobo",
+   "lat": 5.45002,
+   "lon": -4.07093,
+   "pilote": false
+  },
+  {
+   "code": "lhabitat",
+   "nom": "L’habitat",
+   "commune": "Abobo",
+   "lat": 5.4328,
+   "lon": -4.00951,
+   "pilote": false
+  },
+  {
+   "code": "moni",
+   "nom": "Moni",
+   "commune": "Abobo",
+   "lat": 5.46413,
+   "lon": -4.0516,
+   "pilote": false
+  },
+  {
+   "code": "ndotre",
+   "nom": "N’dotré",
+   "commune": "Abobo",
+   "lat": 5.44556,
+   "lon": -4.07201,
+   "pilote": false
+  },
+  {
+   "code": "sagbe_celeste",
+   "nom": "Sagbe celeste",
+   "commune": "Abobo",
+   "lat": 5.41445,
+   "lon": -4.02823,
+   "pilote": false
+  },
+  {
+   "code": "sagbe",
+   "nom": "Sagbé",
+   "commune": "Abobo",
+   "lat": 5.41865,
+   "lon": -4.03082,
+   "pilote": false
+  },
+  {
+   "code": "samake",
+   "nom": "Samake",
+   "commune": "Abobo",
+   "lat": 5.41638,
+   "lon": -4.00672,
+   "pilote": false
+  },
+  {
+   "code": "sapa",
+   "nom": "Sapa",
+   "commune": "Abobo",
+   "lat": 5.4514,
+   "lon": -4.05887,
+   "pilote": false
+  },
+  {
+   "code": "sofaica",
+   "nom": "Sofaica",
+   "commune": "Abobo",
+   "lat": 5.44756,
+   "lon": -4.04191,
+   "pilote": false
+  },
+  {
+   "code": "sos_abobo",
+   "nom": "Sos Abobo",
+   "commune": "Abobo",
+   "lat": 5.43057,
+   "lon": -4.01812,
+   "pilote": false
+  },
+  {
+   "code": "tamini",
+   "nom": "Tamini",
+   "commune": "Abobo",
+   "lat": 5.45144,
+   "lon": -4.0764,
+   "pilote": false
+  },
+  {
+   "code": "yapi",
+   "nom": "Yapi",
+   "commune": "Abobo",
+   "lat": 5.45052,
+   "lon": -4.0745,
+   "pilote": false
+  },
+  {
+   "code": "etoile",
+   "nom": "Étoile",
+   "commune": "Abobo",
+   "lat": 5.42859,
+   "lon": -4.02045,
+   "pilote": false
+  },
+  {
+   "code": "220_logements",
+   "nom": "220 logements",
+   "commune": "Adjamé",
+   "lat": 5.35162,
+   "lon": -4.01777,
+   "pilote": false
+  },
+  {
+   "code": "abobo_adjame",
+   "nom": "Abobo Adjame",
+   "commune": "Adjamé",
+   "lat": 5.38524,
+   "lon": -4.02095,
+   "pilote": false
+  },
+  {
+   "code": "adjame",
+   "nom": "Adjamé",
+   "commune": "Adjamé",
+   "lat": 5.35312,
+   "lon": -4.0222,
+   "pilote": false
+  },
+  {
+   "code": "bracodi",
+   "nom": "Bracodi",
+   "commune": "Adjamé",
+   "lat": 5.3616,
+   "lon": -4.02523,
+   "pilote": false
+  },
+  {
+   "code": "bromakote",
+   "nom": "Bromakoté",
+   "commune": "Adjamé",
+   "lat": 5.3524,
+   "lon": -4.03049,
+   "pilote": false
+  },
+  {
+   "code": "habitat",
+   "nom": "Habitat",
+   "commune": "Adjamé",
+   "lat": 5.35887,
+   "lon": -4.02395,
+   "pilote": false
+  },
+  {
+   "code": "latin",
+   "nom": "Latin",
+   "commune": "Adjamé",
+   "lat": 5.35905,
+   "lon": -4.02078,
+   "pilote": false
+  },
+  {
+   "code": "macaci",
+   "nom": "Macaci",
+   "commune": "Adjamé",
+   "lat": 5.37691,
+   "lon": -4.02557,
+   "pilote": false
+  },
+  {
+   "code": "pailler",
+   "nom": "Pailler",
+   "commune": "Adjamé",
+   "lat": 5.37671,
+   "lon": -4.01332,
+   "pilote": false
+  },
+  {
+   "code": "quartier_chicane",
+   "nom": "Quartier Chicane",
+   "commune": "Adjamé",
+   "lat": 5.35891,
+   "lon": -4.0185,
+   "pilote": false
+  },
+  {
+   "code": "quartier_manguier",
+   "nom": "Quartier Manguier",
+   "commune": "Adjamé",
+   "lat": 5.35564,
+   "lon": -4.01651,
+   "pilote": false
+  },
+  {
+   "code": "saint_michel",
+   "nom": "Saint-Michel",
+   "commune": "Adjamé",
+   "lat": 5.34548,
+   "lon": -4.02202,
+   "pilote": false
+  },
+  {
+   "code": "williamsville",
+   "nom": "Williamsville",
+   "commune": "Adjamé",
+   "lat": 5.36866,
+   "lon": -4.02383,
+   "pilote": false
+  },
+  {
+   "code": "anyama_adjame",
+   "nom": "Anyama Adjamé",
+   "commune": "Anyama",
+   "lat": 5.48041,
+   "lon": -4.04469,
+   "pilote": false
+  },
+  {
+   "code": "anyama_ahouabo",
+   "nom": "Anyama Ahouabo",
+   "commune": "Anyama",
+   "lat": 5.50332,
+   "lon": -4.02534,
+   "pilote": false
+  },
+  {
+   "code": "anyama_sossokoua",
+   "nom": "Anyama Sossokoua",
+   "commune": "Anyama",
+   "lat": 5.49462,
+   "lon": -4.05183,
+   "pilote": false
+  },
+  {
+   "code": "kouaokrou",
+   "nom": "Kouaokrou",
+   "commune": "Anyama",
+   "lat": 5.47684,
+   "lon": -4.05369,
+   "pilote": false
+  },
+  {
+   "code": "abobo_doume_village",
+   "nom": "Abobo Doumé village",
+   "commune": "Attécoubé",
+   "lat": 5.30913,
+   "lon": -4.04011,
+   "pilote": false
+  },
+  {
+   "code": "agban_attie",
+   "nom": "Agban-Attié",
+   "commune": "Attécoubé",
+   "lat": 5.35556,
+   "lon": -4.0501,
+   "pilote": false
+  },
+  {
+   "code": "agban_village",
+   "nom": "Agban-village",
+   "commune": "Attécoubé",
+   "lat": 5.36023,
+   "lon": -4.03334,
+   "pilote": false
+  },
+  {
+   "code": "attecoube",
+   "nom": "Attécoubé",
+   "commune": "Attécoubé",
+   "lat": 5.34817,
+   "lon": -4.03408,
+   "pilote": false
+  },
+  {
+   "code": "attecoube_3",
+   "nom": "Attécoubé 3",
+   "commune": "Attécoubé",
+   "lat": 5.35222,
+   "lon": -4.05108,
+   "pilote": false
+  },
+  {
+   "code": "attecoube_nimatoulaye",
+   "nom": "Attécoubé Nimatoulaye",
+   "commune": "Attécoubé",
+   "lat": 5.34979,
+   "lon": -4.04728,
+   "pilote": false
+  },
+  {
+   "code": "banco",
+   "nom": "Banco",
+   "commune": "Attécoubé",
+   "lat": 5.342,
+   "lon": -4.038,
+   "pilote": true
+  },
+  {
+   "code": "banco_nord",
+   "nom": "Banco nord",
+   "commune": "Attécoubé",
+   "lat": 5.34374,
+   "lon": -4.05411,
+   "pilote": false
+  },
+  {
+   "code": "bidjante",
+   "nom": "Bidjanté",
+   "commune": "Attécoubé",
+   "lat": 5.34438,
+   "lon": -4.03295,
+   "pilote": false
+  },
+  {
+   "code": "djene",
+   "nom": "Djéné",
+   "commune": "Attécoubé",
+   "lat": 5.3468,
+   "lon": -4.04566,
+   "pilote": false
+  },
+  {
+   "code": "gbebouto",
+   "nom": "Gbebouto",
+   "commune": "Attécoubé",
+   "lat": 5.35445,
+   "lon": -4.03577,
+   "pilote": false
+  },
+  {
+   "code": "jean_paul_ii",
+   "nom": "Jean Paul II",
+   "commune": "Attécoubé",
+   "lat": 5.3293,
+   "lon": -4.04105,
+   "pilote": false
+  },
+  {
+   "code": "jerusalem",
+   "nom": "Jérusalem",
+   "commune": "Attécoubé",
+   "lat": 5.31604,
+   "lon": -4.04039,
+   "pilote": false
+  },
+  {
+   "code": "jerusalem_1",
+   "nom": "Jérusalem 1",
+   "commune": "Attécoubé",
+   "lat": 5.31718,
+   "lon": -4.04106,
+   "pilote": false
+  },
+  {
+   "code": "jerusalem_2",
+   "nom": "Jérusalem 2",
+   "commune": "Attécoubé",
+   "lat": 5.31902,
+   "lon": -4.04157,
+   "pilote": false
+  },
+  {
+   "code": "jerusalem_residentiel",
+   "nom": "Jérusalem-résidentiel",
+   "commune": "Attécoubé",
+   "lat": 5.31389,
+   "lon": -4.03969,
+   "pilote": false
+  },
+  {
+   "code": "lackman",
+   "nom": "Lackman",
+   "commune": "Attécoubé",
+   "lat": 5.31908,
+   "lon": -4.03533,
+   "pilote": false
+  },
+  {
+   "code": "loukoukro_ekare",
+   "nom": "Loukoukro Ekaré",
+   "commune": "Attécoubé",
+   "lat": 5.34342,
+   "lon": -4.04573,
+   "pilote": false
+  },
+  {
+   "code": "moussikro",
+   "nom": "Moussikro",
+   "commune": "Attécoubé",
+   "lat": 5.33974,
+   "lon": -4.05107,
+   "pilote": false
+  },
+  {
+   "code": "quartier_espoir",
+   "nom": "Quartier Espoir",
+   "commune": "Attécoubé",
+   "lat": 5.35036,
+   "lon": -4.03839,
+   "pilote": false
+  },
+  {
+   "code": "quartier_mosquee",
+   "nom": "Quartier Mosquée",
+   "commune": "Attécoubé",
+   "lat": 5.34975,
+   "lon": -4.0355,
+   "pilote": false
+  },
+  {
+   "code": "quartier_residentiel",
+   "nom": "Quartier Résidentiel",
+   "commune": "Attécoubé",
+   "lat": 5.3452,
+   "lon": -4.05206,
+   "pilote": false
+  },
+  {
+   "code": "quartier_saint_joseph",
+   "nom": "Quartier Saint Joseph",
+   "commune": "Attécoubé",
+   "lat": 5.35282,
+   "lon": -4.03401,
+   "pilote": false
+  },
+  {
+   "code": "quartier_ecole",
+   "nom": "Quartier École",
+   "commune": "Attécoubé",
+   "lat": 5.34877,
+   "lon": -4.03272,
+   "pilote": false
+  },
+  {
+   "code": "sante_iii",
+   "nom": "Santé III",
+   "commune": "Attécoubé",
+   "lat": 5.33674,
+   "lon": -4.04743,
+   "pilote": false
+  },
+  {
+   "code": "sante_village",
+   "nom": "Santé-village",
+   "commune": "Attécoubé",
+   "lat": 5.33326,
+   "lon": -4.03925,
+   "pilote": false
+  },
+  {
+   "code": "abatta_bceao",
+   "nom": "Abatta BCEAO",
+   "commune": "Bingerville",
+   "lat": 5.34487,
+   "lon": -3.91603,
+   "pilote": false
+  },
+  {
+   "code": "abatta_cite_police",
+   "nom": "Abatta Cité Police",
+   "commune": "Bingerville",
+   "lat": 5.35835,
+   "lon": -3.92279,
+   "pilote": false
+  },
+  {
+   "code": "abatta_sicta",
+   "nom": "Abatta Sicta",
+   "commune": "Bingerville",
+   "lat": 5.33784,
+   "lon": -3.92412,
+   "pilote": false
+  },
+  {
+   "code": "adjame_bingerville",
+   "nom": "Adjamé",
+   "commune": "Bingerville",
+   "lat": 5.34795,
+   "lon": -3.87274,
+   "pilote": false
+  },
+  {
+   "code": "agban",
+   "nom": "Agban",
+   "commune": "Bingerville",
+   "lat": 5.3107,
+   "lon": -3.85553,
+   "pilote": false
+  },
+  {
+   "code": "akoue_sante_2",
+   "nom": "Akoue Santé 2",
+   "commune": "Bingerville",
+   "lat": 5.38271,
+   "lon": -3.90643,
+   "pilote": false
+  },
+  {
+   "code": "akoue_sante",
+   "nom": "Akoué Santé",
+   "commune": "Bingerville",
+   "lat": 5.36674,
+   "lon": -3.89884,
+   "pilote": false
+  },
+  {
+   "code": "akouedo_attie",
+   "nom": "Akouédo Attié",
+   "commune": "Bingerville",
+   "lat": 5.35714,
+   "lon": -3.9291,
+   "pilote": false
+  },
+  {
+   "code": "ana",
+   "nom": "Ana",
+   "commune": "Bingerville",
+   "lat": 5.32627,
+   "lon": -3.87869,
+   "pilote": false
+  },
+  {
+   "code": "blanchon",
+   "nom": "Blanchon",
+   "commune": "Bingerville",
+   "lat": 5.35791,
+   "lon": -3.88079,
+   "pilote": false
+  },
+  {
+   "code": "eloka_to",
+   "nom": "Eloka-To",
+   "commune": "Bingerville",
+   "lat": 5.30267,
+   "lon": -3.74282,
+   "pilote": false
+  },
+  {
+   "code": "eloka_te",
+   "nom": "Eloka-Té",
+   "commune": "Bingerville",
+   "lat": 5.29386,
+   "lon": -3.74875,
+   "pilote": false
+  },
+  {
+   "code": "feh_kesse",
+   "nom": "Feh Kessé",
+   "commune": "Bingerville",
+   "lat": 5.37334,
+   "lon": -3.91011,
+   "pilote": false
+  },
+  {
+   "code": "figuier",
+   "nom": "Figuier",
+   "commune": "Bingerville",
+   "lat": 5.37861,
+   "lon": -3.91133,
+   "pilote": false
+  },
+  {
+   "code": "gbagba",
+   "nom": "Gbagba",
+   "commune": "Bingerville",
+   "lat": 5.35018,
+   "lon": -3.88852,
+   "pilote": false
+  },
+  {
+   "code": "gbagba_extension",
+   "nom": "Gbagba Extension",
+   "commune": "Bingerville",
+   "lat": 5.34053,
+   "lon": -3.88496,
+   "pilote": false
+  },
+  {
+   "code": "kouassi_kakou",
+   "nom": "Kouassi Kakou",
+   "commune": "Bingerville",
+   "lat": 5.36562,
+   "lon": -3.87988,
+   "pilote": false
+  },
+  {
+   "code": "lauriers_9",
+   "nom": "Lauriers 9",
+   "commune": "Bingerville",
+   "lat": 5.36265,
+   "lon": -3.93,
+   "pilote": false
+  },
+  {
+   "code": "quartier_scierie_gib",
+   "nom": "Quartier Scierie GIB",
+   "commune": "Bingerville",
+   "lat": 5.33321,
+   "lon": -3.88134,
+   "pilote": false
+  },
+  {
+   "code": "7e_tranche",
+   "nom": "7ᵉ tranche",
+   "commune": "Cocody",
+   "lat": 5.39262,
+   "lon": -3.98915,
+   "pilote": false
+  },
+  {
+   "code": "8e_tranche",
+   "nom": "8ᵉ tranche",
+   "commune": "Cocody",
+   "lat": 5.39732,
+   "lon": -3.97778,
+   "pilote": false
+  },
+  {
+   "code": "9e_tranche",
+   "nom": "9ᵉ tranche",
+   "commune": "Cocody",
+   "lat": 5.38768,
+   "lon": -3.97674,
+   "pilote": false
+  },
+  {
+   "code": "abri_2000_emeraude_4",
+   "nom": "Abri 2000 Émeraude 4",
+   "commune": "Cocody",
+   "lat": 5.37651,
+   "lon": -3.97049,
+   "pilote": false
+  },
+  {
+   "code": "aghien",
+   "nom": "Aghien",
+   "commune": "Cocody",
+   "lat": 5.38812,
+   "lon": -3.99997,
+   "pilote": false
+  },
+  {
+   "code": "akouedo",
+   "nom": "Akouédo",
+   "commune": "Cocody",
+   "lat": 5.35226,
+   "lon": -3.9407,
+   "pilote": false
+  },
+  {
+   "code": "ambassade",
+   "nom": "Ambassade",
+   "commune": "Cocody",
+   "lat": 5.32953,
+   "lon": -4.00289,
+   "pilote": false
+  },
+  {
+   "code": "angre",
+   "nom": "Angré",
+   "commune": "Cocody",
+   "lat": 5.40543,
+   "lon": -3.98363,
+   "pilote": false
+  },
+  {
+   "code": "angre_cocoteraie",
+   "nom": "Angré Cocoteraie",
+   "commune": "Cocody",
+   "lat": 5.41314,
+   "lon": -3.9856,
+   "pilote": false
+  },
+  {
+   "code": "anono",
+   "nom": "Anono",
+   "commune": "Cocody",
+   "lat": 5.34214,
+   "lon": -3.97359,
+   "pilote": false
+  },
+  {
+   "code": "attoban",
+   "nom": "Attoban",
+   "commune": "Cocody",
+   "lat": 5.36319,
+   "lon": -3.9784,
+   "pilote": false
+  },
+  {
+   "code": "blockauss",
+   "nom": "Blockauss",
+   "commune": "Cocody",
+   "lat": 5.32322,
+   "lon": -4.00183,
+   "pilote": false
+  },
+  {
+   "code": "bonoumin",
+   "nom": "Bonoumin",
+   "commune": "Cocody",
+   "lat": 5.36471,
+   "lon": -3.97258,
+   "pilote": false
+  },
+  {
+   "code": "brahima_toure",
+   "nom": "Brahima Touré",
+   "commune": "Cocody",
+   "lat": 5.38511,
+   "lon": -3.97603,
+   "pilote": false
+  },
+  {
+   "code": "cafeier",
+   "nom": "Caféier",
+   "commune": "Cocody",
+   "lat": 5.3957,
+   "lon": -3.97349,
+   "pilote": false
+  },
+  {
+   "code": "ciad_primo",
+   "nom": "Ciad Primo",
+   "commune": "Cocody",
+   "lat": 5.32656,
+   "lon": -3.94947,
+   "pilote": false
+  },
+  {
+   "code": "cite_la_nouvelle_jerusalem",
+   "nom": "Cité La Nouvelle Jérusalem",
+   "commune": "Cocody",
+   "lat": 5.35332,
+   "lon": -3.975,
+   "pilote": false
+  },
+  {
+   "code": "cite_sicogi_1001_logements",
+   "nom": "Cité Sicogi 1001 logements",
+   "commune": "Cocody",
+   "lat": 5.4,
+   "lon": -3.98743,
+   "pilote": false
+  },
+  {
+   "code": "cite_sogefia_de_riviera2",
+   "nom": "Cité Sogefia De Riviera2",
+   "commune": "Cocody",
+   "lat": 5.35404,
+   "lon": -3.97289,
+   "pilote": false
+  },
+  {
+   "code": "cite_soleil_2",
+   "nom": "Cité soleil 2",
+   "commune": "Cocody",
+   "lat": 5.40072,
+   "lon": -3.97236,
+   "pilote": false
+  },
+  {
+   "code": "cnps_9e_tranche",
+   "nom": "CNPS 9ᵉ tranche",
+   "commune": "Cocody",
+   "lat": 5.38447,
+   "lon": -3.97519,
+   "pilote": false
+  },
+  {
+   "code": "cocody",
+   "nom": "Cocody",
+   "commune": "Cocody",
+   "lat": 5.35737,
+   "lon": -3.99493,
+   "pilote": false
+  },
+  {
+   "code": "colombie",
+   "nom": "Colombie",
+   "commune": "Cocody",
+   "lat": 5.37529,
+   "lon": -4.00395,
+   "pilote": false
+  },
+  {
+   "code": "danga",
+   "nom": "Danga",
+   "commune": "Cocody",
+   "lat": 5.3388,
+   "lon": -4.00606,
+   "pilote": false
+  },
+  {
+   "code": "danga_nord",
+   "nom": "Danga Nord",
+   "commune": "Cocody",
+   "lat": 5.34431,
+   "lon": -4.00551,
+   "pilote": false
+  },
+  {
+   "code": "deux_plateaux",
+   "nom": "Deux Plateaux",
+   "commune": "Cocody",
+   "lat": 5.36967,
+   "lon": -3.99195,
+   "pilote": false
+  },
+  {
+   "code": "djibi",
+   "nom": "Djibi",
+   "commune": "Cocody",
+   "lat": 5.42202,
+   "lon": -3.98193,
+   "pilote": false
+  },
+  {
+   "code": "djorogobite",
+   "nom": "Djorogobité",
+   "commune": "Cocody",
+   "lat": 5.38113,
+   "lon": -3.95606,
+   "pilote": false
+  },
+  {
+   "code": "dokui_djomi",
+   "nom": "Dokui Djomi",
+   "commune": "Cocody",
+   "lat": 5.39483,
+   "lon": -3.99897,
+   "pilote": false
+  },
+  {
+   "code": "dokui_sopim",
+   "nom": "Dokui Sopim",
+   "commune": "Cocody",
+   "lat": 5.39426,
+   "lon": -4.00268,
+   "pilote": false
+  },
+  {
+   "code": "ekra",
+   "nom": "Ekra",
+   "commune": "Cocody",
+   "lat": 5.38824,
+   "lon": -3.97833,
+   "pilote": false
+  },
+  {
+   "code": "faya_cite_petroci",
+   "nom": "Faya Cité Petroci",
+   "commune": "Cocody",
+   "lat": 5.37702,
+   "lon": -3.92598,
+   "pilote": false
+  },
+  {
+   "code": "faya_saint_paul",
+   "nom": "Faya Saint Paul",
+   "commune": "Cocody",
+   "lat": 5.36772,
+   "lon": -3.934,
+   "pilote": false
+  },
+  {
+   "code": "genie_2000",
+   "nom": "Genie 2000",
+   "commune": "Cocody",
+   "lat": 5.36746,
+   "lon": -3.92503,
+   "pilote": false
+  },
+  {
+   "code": "gobelet",
+   "nom": "Gobelet",
+   "commune": "Cocody",
+   "lat": 5.37311,
+   "lon": -3.98757,
+   "pilote": false
+  },
+  {
+   "code": "gobelet_village",
+   "nom": "Gobelet village",
+   "commune": "Cocody",
+   "lat": 5.36691,
+   "lon": -3.98325,
+   "pilote": false
+  },
+  {
+   "code": "golf_laguna",
+   "nom": "Golf Laguna",
+   "commune": "Cocody",
+   "lat": 5.32844,
+   "lon": -3.96219,
+   "pilote": false
+  },
+  {
+   "code": "lauriers_5",
+   "nom": "Lauriers 5",
+   "commune": "Cocody",
+   "lat": 5.38031,
+   "lon": -4.00047,
+   "pilote": false
+  },
+  {
+   "code": "les_jardins_de_la_riviera",
+   "nom": "Les Jardins de la Riviéra",
+   "commune": "Cocody",
+   "lat": 5.3501,
+   "lon": -3.97971,
+   "pilote": false
+  },
+  {
+   "code": "les_palmeraies",
+   "nom": "Les Palmeraies",
+   "commune": "Cocody",
+   "lat": 5.36981,
+   "lon": -3.95612,
+   "pilote": false
+  },
+  {
+   "code": "lycee_technique",
+   "nom": "Lycée Technique",
+   "commune": "Cocody",
+   "lat": 5.35113,
+   "lon": -4.00619,
+   "pilote": false
+  },
+  {
+   "code": "m_pouto",
+   "nom": "M'pouto",
+   "commune": "Cocody",
+   "lat": 5.32697,
+   "lon": -3.95611,
+   "pilote": false
+  },
+  {
+   "code": "mermoz",
+   "nom": "Mermoz",
+   "commune": "Cocody",
+   "lat": 5.34071,
+   "lon": -4.00037,
+   "pilote": false
+  },
+  {
+   "code": "mbadon",
+   "nom": "M’Badon",
+   "commune": "Cocody",
+   "lat": 5.32767,
+   "lon": -3.93473,
+   "pilote": false
+  },
+  {
+   "code": "nouveau_camp",
+   "nom": "Nouveau camp",
+   "commune": "Cocody",
+   "lat": 5.38095,
+   "lon": -3.94056,
+   "pilote": false
+  },
+  {
+   "code": "plateau_dokui",
+   "nom": "Plateau Dokui",
+   "commune": "Cocody",
+   "lat": 5.39617,
+   "lon": -4.00096,
+   "pilote": false
+  },
+  {
+   "code": "riviera",
+   "nom": "Riviera",
+   "commune": "Cocody",
+   "lat": 5.36,
+   "lon": -3.965,
+   "pilote": true
+  },
+  {
+   "code": "riviera_eden",
+   "nom": "Riviera-Eden",
+   "commune": "Cocody",
+   "lat": 5.32649,
+   "lon": -3.94005,
+   "pilote": false
+  },
+  {
+   "code": "riviera_1",
+   "nom": "Riviéra 1",
+   "commune": "Cocody",
+   "lat": 5.33297,
+   "lon": -3.9784,
+   "pilote": false
+  },
+  {
+   "code": "riviera_2",
+   "nom": "Riviéra 2",
+   "commune": "Cocody",
+   "lat": 5.34646,
+   "lon": -3.97476,
+   "pilote": false
+  },
+  {
+   "code": "riviera_3",
+   "nom": "Riviéra 3",
+   "commune": "Cocody",
+   "lat": 5.35341,
+   "lon": -3.95837,
+   "pilote": false
+  },
+  {
+   "code": "riviera_4",
+   "nom": "Riviéra 4",
+   "commune": "Cocody",
+   "lat": 5.33902,
+   "lon": -3.95546,
+   "pilote": false
+  },
+  {
+   "code": "riviera_6",
+   "nom": "Riviéra 6",
+   "commune": "Cocody",
+   "lat": 5.34238,
+   "lon": -3.93948,
+   "pilote": false
+  },
+  {
+   "code": "riviera_beach",
+   "nom": "Riviéra Beach",
+   "commune": "Cocody",
+   "lat": 5.33038,
+   "lon": -3.96457,
+   "pilote": false
+  },
+  {
+   "code": "riviera_bonoumin",
+   "nom": "Riviéra Bonoumin",
+   "commune": "Cocody",
+   "lat": 5.37941,
+   "lon": -3.97498,
+   "pilote": false
+  },
+  {
+   "code": "rosier_4e_programme",
+   "nom": "Rosier 4e Programme",
+   "commune": "Cocody",
+   "lat": 5.38223,
+   "lon": -3.95894,
+   "pilote": false
+  },
+  {
+   "code": "rosiers_1er_programme",
+   "nom": "Rosiers 1er Programme",
+   "commune": "Cocody",
+   "lat": 5.37507,
+   "lon": -3.96439,
+   "pilote": false
+  },
+  {
+   "code": "rosiers_2e_programme",
+   "nom": "Rosiers 2e Programme",
+   "commune": "Cocody",
+   "lat": 5.37785,
+   "lon": -3.96493,
+   "pilote": false
+  },
+  {
+   "code": "rosiers_3e_programme_rive_droite",
+   "nom": "Rosiers 3e Programme Rive Droite",
+   "commune": "Cocody",
+   "lat": 5.38173,
+   "lon": -3.96401,
+   "pilote": false
+  },
+  {
+   "code": "rosiers_3e_programme_rive_gauche",
+   "nom": "Rosiers 3e Programme Rive Gauche",
+   "commune": "Cocody",
+   "lat": 5.38155,
+   "lon": -3.96608,
+   "pilote": false
+  },
+  {
+   "code": "rosiers_5e_programme",
+   "nom": "Rosiers 5e Programme",
+   "commune": "Cocody",
+   "lat": 5.38958,
+   "lon": -3.96773,
+   "pilote": false
+  },
+  {
+   "code": "saint_viateur",
+   "nom": "Saint Viateur",
+   "commune": "Cocody",
+   "lat": 5.38299,
+   "lon": -3.95291,
+   "pilote": false
+  },
+  {
+   "code": "sanon",
+   "nom": "Sanon",
+   "commune": "Cocody",
+   "lat": 5.38653,
+   "lon": -3.99946,
+   "pilote": false
+  },
+  {
+   "code": "sci_les_rosiers",
+   "nom": "SCI Les Rosiers",
+   "commune": "Cocody",
+   "lat": 5.39238,
+   "lon": -3.96895,
+   "pilote": false
+  },
+  {
+   "code": "sipim_3",
+   "nom": "Sipim 3",
+   "commune": "Cocody",
+   "lat": 5.38502,
+   "lon": -3.96619,
+   "pilote": false
+  },
+  {
+   "code": "soprodav",
+   "nom": "Soprodav",
+   "commune": "Cocody",
+   "lat": 5.36369,
+   "lon": -3.95636,
+   "pilote": false
+  },
+  {
+   "code": "star_12",
+   "nom": "Star 12",
+   "commune": "Cocody",
+   "lat": 5.38541,
+   "lon": -3.97111,
+   "pilote": false
+  },
+  {
+   "code": "star_14",
+   "nom": "Star 14",
+   "commune": "Cocody",
+   "lat": 5.38203,
+   "lon": -3.96996,
+   "pilote": false
+  },
+  {
+   "code": "triangle",
+   "nom": "Triangle",
+   "commune": "Cocody",
+   "lat": 5.36193,
+   "lon": -3.95275,
+   "pilote": false
+  },
+  {
+   "code": "val_doyen",
+   "nom": "Val Doyen",
+   "commune": "Cocody",
+   "lat": 5.33375,
+   "lon": -4.00071,
+   "pilote": false
+  },
+  {
+   "code": "vallon",
+   "nom": "Vallon",
+   "commune": "Cocody",
+   "lat": 5.35853,
+   "lon": -3.99401,
+   "pilote": false
+  },
+  {
+   "code": "vieux_cocody",
+   "nom": "Vieux Cocody",
+   "commune": "Cocody",
+   "lat": 5.33937,
+   "lon": -4.00302,
+   "pilote": false
+  },
+  {
+   "code": "vision_2000",
+   "nom": "Vision 2000",
+   "commune": "Cocody",
+   "lat": 5.3881,
+   "lon": -3.97331,
+   "pilote": false
+  },
+  {
+   "code": "divo",
+   "nom": "Divo",
+   "commune": "Koumassi",
+   "lat": 5.3068,
+   "lon": -3.95019,
+   "pilote": false
+  },
+  {
+   "code": "fanny_koumassi",
+   "nom": "Fanny",
+   "commune": "Koumassi",
+   "lat": 5.31222,
+   "lon": -3.94839,
+   "pilote": false
+  },
+  {
+   "code": "koumassi",
+   "nom": "Koumassi",
+   "commune": "Koumassi",
+   "lat": 5.2927,
+   "lon": -3.95858,
+   "pilote": false
+  },
+  {
+   "code": "koumassi_haoussabougou",
+   "nom": "Koumassi Haoussabougou",
+   "commune": "Koumassi",
+   "lat": 5.29268,
+   "lon": -3.97292,
+   "pilote": false
+  },
+  {
+   "code": "koumassi_remblais",
+   "nom": "Koumassi remblais",
+   "commune": "Koumassi",
+   "lat": 5.30038,
+   "lon": -3.96443,
+   "pilote": false
+  },
+  {
+   "code": "koumassi_sicogi",
+   "nom": "Koumassi Sicogi",
+   "commune": "Koumassi",
+   "lat": 5.28335,
+   "lon": -3.96499,
+   "pilote": false
+  },
+  {
+   "code": "prodomo",
+   "nom": "Prodomo",
+   "commune": "Koumassi",
+   "lat": 5.30046,
+   "lon": -3.95064,
+   "pilote": false
+  },
+  {
+   "code": "ancien_koumassi",
+   "nom": "Ancien Koumassi",
+   "commune": "Marcory",
+   "lat": 5.27534,
+   "lon": -3.96782,
+   "pilote": false
+  },
+  {
+   "code": "anoumabo",
+   "nom": "Anoumabo",
+   "commune": "Marcory",
+   "lat": 5.30966,
+   "lon": -3.96822,
+   "pilote": false
+  },
+  {
+   "code": "bietri",
+   "nom": "Biétri",
+   "commune": "Marcory",
+   "lat": 5.27768,
+   "lon": -3.97499,
+   "pilote": false
+  },
+  {
+   "code": "les_grands_moulins",
+   "nom": "Les Grands Moulins",
+   "commune": "Marcory",
+   "lat": 5.27642,
+   "lon": -3.97648,
+   "pilote": false
+  },
+  {
+   "code": "marcory",
+   "nom": "Marcory",
+   "commune": "Marcory",
+   "lat": 5.30361,
+   "lon": -3.9854,
+   "pilote": false
+  },
+  {
+   "code": "marcory_residentiel",
+   "nom": "Marcory Résidentiel",
+   "commune": "Marcory",
+   "lat": 5.31154,
+   "lon": -3.99374,
+   "pilote": false
+  },
+  {
+   "code": "massarana",
+   "nom": "Massarana",
+   "commune": "Marcory",
+   "lat": 5.29976,
+   "lon": -3.98472,
+   "pilote": false
+  },
+  {
+   "code": "zone_4",
+   "nom": "Zone 4",
+   "commune": "Marcory",
+   "lat": 5.29194,
+   "lon": -3.98127,
+   "pilote": false
+  },
+  {
+   "code": "zone_4a",
+   "nom": "Zone 4a",
+   "commune": "Marcory",
+   "lat": 5.29687,
+   "lon": -3.98843,
+   "pilote": false
+  },
+  {
+   "code": "zone_4b",
+   "nom": "Zone 4b",
+   "commune": "Marcory",
+   "lat": 5.29208,
+   "lon": -3.98788,
+   "pilote": false
+  },
+  {
+   "code": "zone_4c",
+   "nom": "Zone 4C",
+   "commune": "Marcory",
+   "lat": 5.28729,
+   "lon": -3.97596,
+   "pilote": false
+  },
+  {
+   "code": "indenie",
+   "nom": "Indénié",
+   "commune": "Plateau",
+   "lat": 5.34043,
+   "lon": -4.02248,
+   "pilote": false
+  },
+  {
+   "code": "le_plateau",
+   "nom": "Le Plateau",
+   "commune": "Plateau",
+   "lat": 5.32805,
+   "lon": -4.02125,
+   "pilote": false
+  },
+  {
+   "code": "adjifou_un",
+   "nom": "Adjifou Un",
+   "commune": "Port-Bouët",
+   "lat": 5.245,
+   "lon": -3.9284,
+   "pilote": false
+  },
+  {
+   "code": "adjouffou",
+   "nom": "Adjouffou",
+   "commune": "Port-Bouët",
+   "lat": 5.24925,
+   "lon": -3.91052,
+   "pilote": false
+  },
+  {
+   "code": "anani_amamou",
+   "nom": "Anani-Amamou",
+   "commune": "Port-Bouët",
+   "lat": 5.23575,
+   "lon": -3.86884,
+   "pilote": false
+  },
+  {
+   "code": "dehita",
+   "nom": "Déhita",
+   "commune": "Port-Bouët",
+   "lat": 5.26902,
+   "lon": -3.96213,
+   "pilote": false
+  },
+  {
+   "code": "jean_folie",
+   "nom": "Jean folie",
+   "commune": "Port-Bouët",
+   "lat": 5.24267,
+   "lon": -3.91389,
+   "pilote": false
+  },
+  {
+   "code": "pedeko",
+   "nom": "Pedéko",
+   "commune": "Port-Bouët",
+   "lat": 5.26265,
+   "lon": -4.02489,
+   "pilote": false
+  },
+  {
+   "code": "petit_bassam",
+   "nom": "Petit Bassam",
+   "commune": "Port-Bouët",
+   "lat": 5.25785,
+   "lon": -3.96767,
+   "pilote": false
+  },
+  {
+   "code": "port_bouet",
+   "nom": "Port-Bouët",
+   "commune": "Port-Bouët",
+   "lat": 5.25688,
+   "lon": -3.95863,
+   "pilote": false
+  },
+  {
+   "code": "quartier_elephant",
+   "nom": "Quartier Éléphant",
+   "commune": "Port-Bouët",
+   "lat": 5.24246,
+   "lon": -3.88827,
+   "pilote": false
+  },
+  {
+   "code": "vera",
+   "nom": "Vera",
+   "commune": "Port-Bouët",
+   "lat": 5.23744,
+   "lon": -3.86169,
+   "pilote": false
+  },
+  {
+   "code": "vridi",
+   "nom": "Vridi",
+   "commune": "Port-Bouët",
+   "lat": 5.26486,
+   "lon": -4.00232,
+   "pilote": false
+  },
+  {
+   "code": "audouin_assadin",
+   "nom": "Audouin-Assadin",
+   "commune": "Songon",
+   "lat": 5.29165,
+   "lon": -4.1399,
+   "pilote": false
+  },
+  {
+   "code": "audouin_beugretto",
+   "nom": "Audouin-Beugretto",
+   "commune": "Songon",
+   "lat": 5.29108,
+   "lon": -4.14262,
+   "pilote": false
+  },
+  {
+   "code": "djepoto",
+   "nom": "Djèpoto",
+   "commune": "Songon",
+   "lat": 5.31698,
+   "lon": -4.19404,
+   "pilote": false
+  },
+  {
+   "code": "djepoto_israel",
+   "nom": "Djèpoto Israel",
+   "commune": "Songon",
+   "lat": 5.3141,
+   "lon": -4.19101,
+   "pilote": false
+  },
+  {
+   "code": "godoume",
+   "nom": "Godoumé",
+   "commune": "Songon",
+   "lat": 5.31839,
+   "lon": -4.19363,
+   "pilote": false
+  },
+  {
+   "code": "songon_agban",
+   "nom": "Songon-Agban",
+   "commune": "Songon",
+   "lat": 5.31785,
+   "lon": -4.25513,
+   "pilote": false
+  },
+  {
+   "code": "songon_dagbe",
+   "nom": "Songon-Dagbé",
+   "commune": "Songon",
+   "lat": 5.3151,
+   "lon": -4.22854,
+   "pilote": false
+  },
+  {
+   "code": "songon_mbrathe",
+   "nom": "Songon-M’brathé",
+   "commune": "Songon",
+   "lat": 5.31465,
+   "lon": -4.25822,
+   "pilote": false
+  },
+  {
+   "code": "arras",
+   "nom": "Arras",
+   "commune": "Treichville",
+   "lat": 5.29995,
+   "lon": -4.00339,
+   "pilote": false
+  },
+  {
+   "code": "biafra",
+   "nom": "Biafra",
+   "commune": "Treichville",
+   "lat": 5.31344,
+   "lon": -4.00484,
+   "pilote": false
+  },
+  {
+   "code": "nanan_yamousso",
+   "nom": "Nanan Yamousso",
+   "commune": "Treichville",
+   "lat": 5.30701,
+   "lon": -4.00519,
+   "pilote": false
+  },
+  {
+   "code": "quartier_france_amerique",
+   "nom": "Quartier France-Amérique",
+   "commune": "Treichville",
+   "lat": 5.3015,
+   "lon": -4.01249,
+   "pilote": false
+  },
+  {
+   "code": "treichville",
+   "nom": "Treichville",
+   "commune": "Treichville",
+   "lat": 5.30601,
+   "lon": -4.00811,
+   "pilote": false
+  },
+  {
+   "code": "zone_2b",
+   "nom": "Zone 2b",
+   "commune": "Treichville",
+   "lat": 5.29962,
+   "lon": -4.00954,
+   "pilote": false
+  },
+  {
+   "code": "zone_3",
+   "nom": "Zone 3",
+   "commune": "Treichville",
+   "lat": 5.29571,
+   "lon": -3.99597,
+   "pilote": false
+  },
+  {
+   "code": "zone_industriele_de_treichville",
+   "nom": "Zone Industriele de Treichville",
+   "commune": "Treichville",
+   "lat": 5.28106,
+   "lon": -4.01062,
+   "pilote": false
+  },
+  {
+   "code": "abiatrana",
+   "nom": "Abiatrana",
+   "commune": "Yopougon",
+   "lat": 5.27107,
+   "lon": -4.07402,
+   "pilote": false
+  },
+  {
+   "code": "academie",
+   "nom": "Académie",
+   "commune": "Yopougon",
+   "lat": 5.31658,
+   "lon": -4.11275,
+   "pilote": false
+  },
+  {
+   "code": "academie_residentiel",
+   "nom": "Académie résidentiel",
+   "commune": "Yopougon",
+   "lat": 5.31411,
+   "lon": -4.1125,
+   "pilote": false
+  },
+  {
+   "code": "amba",
+   "nom": "Amba",
+   "commune": "Yopougon",
+   "lat": 5.28886,
+   "lon": -4.10874,
+   "pilote": false
+  },
+  {
+   "code": "ananeraie",
+   "nom": "Ananeraie",
+   "commune": "Yopougon",
+   "lat": 5.35207,
+   "lon": -4.10147,
+   "pilote": false
+  },
+  {
+   "code": "andokoi",
+   "nom": "Andokoi",
+   "commune": "Yopougon",
+   "lat": 5.36607,
+   "lon": -4.06824,
+   "pilote": false
+  },
+  {
+   "code": "attie",
+   "nom": "Attié",
+   "commune": "Yopougon",
+   "lat": 5.34756,
+   "lon": -4.0797,
+   "pilote": false
+  },
+  {
+   "code": "azito_village",
+   "nom": "Azito Village",
+   "commune": "Yopougon",
+   "lat": 5.30152,
+   "lon": -4.08161,
+   "pilote": false
+  },
+  {
+   "code": "banco_2",
+   "nom": "Banco 2",
+   "commune": "Yopougon",
+   "lat": 5.35152,
+   "lon": -4.0797,
+   "pilote": false
+  },
+  {
+   "code": "banco_sud",
+   "nom": "Banco Sud",
+   "commune": "Yopougon",
+   "lat": 5.32951,
+   "lon": -4.04922,
+   "pilote": false
+  },
+  {
+   "code": "batim_2",
+   "nom": "Batim 2",
+   "commune": "Yopougon",
+   "lat": 5.36022,
+   "lon": -4.09199,
+   "pilote": false
+  },
+  {
+   "code": "bel_air",
+   "nom": "Bel Air",
+   "commune": "Yopougon",
+   "lat": 5.34594,
+   "lon": -4.06269,
+   "pilote": false
+  },
+  {
+   "code": "bokan",
+   "nom": "Bokan",
+   "commune": "Yopougon",
+   "lat": 5.28918,
+   "lon": -4.10302,
+   "pilote": false
+  },
+  {
+   "code": "bonikro",
+   "nom": "Bonikro",
+   "commune": "Yopougon",
+   "lat": 5.35086,
+   "lon": -4.10536,
+   "pilote": false
+  },
+  {
+   "code": "beago",
+   "nom": "Béago",
+   "commune": "Yopougon",
+   "lat": 5.30755,
+   "lon": -4.07007,
+   "pilote": false
+  },
+  {
+   "code": "chevaux",
+   "nom": "Chevaux",
+   "commune": "Yopougon",
+   "lat": 5.3688,
+   "lon": -4.06515,
+   "pilote": false
+  },
+  {
+   "code": "complexe",
+   "nom": "Complexe",
+   "commune": "Yopougon",
+   "lat": 5.3414,
+   "lon": -4.06502,
+   "pilote": false
+  },
+  {
+   "code": "coprim_zenith",
+   "nom": "Coprim Zenith",
+   "commune": "Yopougon",
+   "lat": 5.32594,
+   "lon": -4.09449,
+   "pilote": false
+  },
+  {
+   "code": "deuxieme_tranche",
+   "nom": "Deuxième tranche",
+   "commune": "Yopougon",
+   "lat": 5.33585,
+   "lon": -4.09823,
+   "pilote": false
+  },
+  {
+   "code": "diop",
+   "nom": "Diop",
+   "commune": "Yopougon",
+   "lat": 5.31445,
+   "lon": -4.10998,
+   "pilote": false
+  },
+  {
+   "code": "doukoure",
+   "nom": "Doukouré",
+   "commune": "Yopougon",
+   "lat": 5.3354,
+   "lon": -4.07461,
+   "pilote": false
+  },
+  {
+   "code": "fanny",
+   "nom": "Fanny",
+   "commune": "Yopougon",
+   "lat": 5.36113,
+   "lon": -4.06347,
+   "pilote": false
+  },
+  {
+   "code": "figayo",
+   "nom": "Figayo",
+   "commune": "Yopougon",
+   "lat": 5.34859,
+   "lon": -4.07195,
+   "pilote": false
+  },
+  {
+   "code": "fin_goudron",
+   "nom": "Fin goudron",
+   "commune": "Yopougon",
+   "lat": 5.32213,
+   "lon": -4.11264,
+   "pilote": false
+  },
+  {
+   "code": "gabriel_gare",
+   "nom": "Gabriel Gare",
+   "commune": "Yopougon",
+   "lat": 5.35716,
+   "lon": -4.0718,
+   "pilote": false
+  },
+  {
+   "code": "gbamnan_djidan_1",
+   "nom": "Gbamnan Djidan 1",
+   "commune": "Yopougon",
+   "lat": 5.33405,
+   "lon": -4.05353,
+   "pilote": false
+  },
+  {
+   "code": "gbamnan_djidan_2_franceville",
+   "nom": "Gbamnan Djidan 2 Franceville",
+   "commune": "Yopougon",
+   "lat": 5.34294,
+   "lon": -4.0926,
+   "pilote": false
+  },
+  {
+   "code": "gesco",
+   "nom": "Gesco",
+   "commune": "Yopougon",
+   "lat": 5.352,
+   "lon": -4.074,
+   "pilote": true
+  },
+  {
+   "code": "gfci",
+   "nom": "GFCI",
+   "commune": "Yopougon",
+   "lat": 5.34988,
+   "lon": -4.06195,
+   "pilote": false
+  },
+  {
+   "code": "hopital",
+   "nom": "Hôpital",
+   "commune": "Yopougon",
+   "lat": 5.3627,
+   "lon": -4.09922,
+   "pilote": false
+  },
+  {
+   "code": "jeankouamekro",
+   "nom": "Jeankouamekro",
+   "commune": "Yopougon",
+   "lat": 5.27505,
+   "lon": -4.08596,
+   "pilote": false
+  },
+  {
+   "code": "judee",
+   "nom": "Judée",
+   "commune": "Yopougon",
+   "lat": 5.37176,
+   "lon": -4.10731,
+   "pilote": false
+  },
+  {
+   "code": "keneya",
+   "nom": "Keneya",
+   "commune": "Yopougon",
+   "lat": 5.34818,
+   "lon": -4.0758,
+   "pilote": false
+  },
+  {
+   "code": "koute",
+   "nom": "Kouté",
+   "commune": "Yopougon",
+   "lat": 5.32514,
+   "lon": -4.07331,
+   "pilote": false
+  },
+  {
+   "code": "koute_village",
+   "nom": "Kouté village",
+   "commune": "Yopougon",
+   "lat": 5.32152,
+   "lon": -4.07489,
+   "pilote": false
+  },
+  {
+   "code": "koweit",
+   "nom": "Koweit",
+   "commune": "Yopougon",
+   "lat": 5.32122,
+   "lon": -4.05446,
+   "pilote": false
+  },
+  {
+   "code": "lauriers_2",
+   "nom": "Lauriers 2",
+   "commune": "Yopougon",
+   "lat": 5.32412,
+   "lon": -4.10549,
+   "pilote": false
+  },
+  {
+   "code": "lauriers_sacos",
+   "nom": "Lauriers Sacos",
+   "commune": "Yopougon",
+   "lat": 5.32511,
+   "lon": -4.10688,
+   "pilote": false
+  },
+  {
+   "code": "les_pays_bas",
+   "nom": "Les Pays-Bas",
+   "commune": "Yopougon",
+   "lat": 5.36915,
+   "lon": -4.10899,
+   "pilote": false
+  },
+  {
+   "code": "lievre_rouge",
+   "nom": "Lièvre rouge",
+   "commune": "Yopougon",
+   "lat": 5.33627,
+   "lon": -4.10793,
+   "pilote": false
+  },
+  {
+   "code": "lokoa_extention",
+   "nom": "Lokoa extention",
+   "commune": "Yopougon",
+   "lat": 5.31526,
+   "lon": -4.10614,
+   "pilote": false
+  },
+  {
+   "code": "mamie_adjoua",
+   "nom": "Mamie Adjoua",
+   "commune": "Yopougon",
+   "lat": 5.36279,
+   "lon": -4.09464,
+   "pilote": false
+  },
+  {
+   "code": "micao",
+   "nom": "Micao",
+   "commune": "Yopougon",
+   "lat": 5.3816,
+   "lon": -4.09776,
+   "pilote": false
+  },
+  {
+   "code": "niangon",
+   "nom": "Niangon",
+   "commune": "Yopougon",
+   "lat": 5.32358,
+   "lon": -4.09822,
+   "pilote": false
+  },
+  {
+   "code": "niangon_adjame",
+   "nom": "Niangon Adjamé",
+   "commune": "Yopougon",
+   "lat": 5.33564,
+   "lon": -4.11862,
+   "pilote": false
+  },
+  {
+   "code": "niangon_lokoa",
+   "nom": "Niangon Lokoa",
+   "commune": "Yopougon",
+   "lat": 5.3112,
+   "lon": -4.10383,
+   "pilote": false
+  },
+  {
+   "code": "niangon_nord",
+   "nom": "Niangon nord",
+   "commune": "Yopougon",
+   "lat": 5.3291,
+   "lon": -4.10348,
+   "pilote": false
+  },
+  {
+   "code": "niangon_sicogi_canal",
+   "nom": "Niangon Sicogi Canal",
+   "commune": "Yopougon",
+   "lat": 5.3224,
+   "lon": -4.08992,
+   "pilote": false
+  },
+  {
+   "code": "niangon_sud",
+   "nom": "Niangon sud",
+   "commune": "Yopougon",
+   "lat": 5.31643,
+   "lon": -4.09372,
+   "pilote": false
+  },
+  {
+   "code": "niangon_sud_sicogi",
+   "nom": "Niangon Sud - Sicogi",
+   "commune": "Yopougon",
+   "lat": 5.31925,
+   "lon": -4.0918,
+   "pilote": false
+  },
+  {
+   "code": "niangon_a_droite",
+   "nom": "Niangon à droite",
+   "commune": "Yopougon",
+   "lat": 5.32055,
+   "lon": -4.10109,
+   "pilote": false
+  },
+  {
+   "code": "niangon_a_gauche",
+   "nom": "Niangon à gauche",
+   "commune": "Yopougon",
+   "lat": 5.32453,
+   "lon": -4.09129,
+   "pilote": false
+  },
+  {
+   "code": "nouveau_bureau",
+   "nom": "Nouveau bureau",
+   "commune": "Yopougon",
+   "lat": 5.33328,
+   "lon": -4.06111,
+   "pilote": false
+  },
+  {
+   "code": "nouveau_quartier",
+   "nom": "Nouveau quartier",
+   "commune": "Yopougon",
+   "lat": 5.33959,
+   "lon": -4.05924,
+   "pilote": false
+  },
+  {
+   "code": "port_bouet_ii",
+   "nom": "Port-Bouët II",
+   "commune": "Yopougon",
+   "lat": 5.35238,
+   "lon": -4.09561,
+   "pilote": false
+  },
+  {
+   "code": "quartier_lem",
+   "nom": "Quartier LEM",
+   "commune": "Yopougon",
+   "lat": 5.33207,
+   "lon": -4.07697,
+   "pilote": false
+  },
+  {
+   "code": "quartier_maroc",
+   "nom": "Quartier Maroc",
+   "commune": "Yopougon",
+   "lat": 5.33942,
+   "lon": -4.0992,
+   "pilote": false
+  },
+  {
+   "code": "quartier_millionnaire",
+   "nom": "Quartier Millionnaire",
+   "commune": "Yopougon",
+   "lat": 5.35429,
+   "lon": -4.06024,
+   "pilote": false
+  },
+  {
+   "code": "sable",
+   "nom": "Sable",
+   "commune": "Yopougon",
+   "lat": 5.35705,
+   "lon": -4.06819,
+   "pilote": false
+  },
+  {
+   "code": "saint_hubert",
+   "nom": "Saint Hubert",
+   "commune": "Yopougon",
+   "lat": 5.36664,
+   "lon": -4.06496,
+   "pilote": false
+  },
+  {
+   "code": "score",
+   "nom": "Score",
+   "commune": "Yopougon",
+   "lat": 5.3402,
+   "lon": -4.07435,
+   "pilote": false
+  },
+  {
+   "code": "selmer",
+   "nom": "Selmer",
+   "commune": "Yopougon",
+   "lat": 5.34037,
+   "lon": -4.07002,
+   "pilote": false
+  },
+  {
+   "code": "selmer_ponty",
+   "nom": "Selmer ponty",
+   "commune": "Yopougon",
+   "lat": 5.34355,
+   "lon": -4.07049,
+   "pilote": false
+  },
+  {
+   "code": "sicogi",
+   "nom": "Sicogi",
+   "commune": "Yopougon",
+   "lat": 5.34409,
+   "lon": -4.07743,
+   "pilote": false
+  },
+  {
+   "code": "sideci",
+   "nom": "Sideci",
+   "commune": "Yopougon",
+   "lat": 5.32625,
+   "lon": -4.08194,
+   "pilote": false
+  },
+  {
+   "code": "siporex",
+   "nom": "Siporex",
+   "commune": "Yopougon",
+   "lat": 5.35417,
+   "lon": -4.07457,
+   "pilote": false
+  },
+  {
+   "code": "sogefiha_solic_1_2",
+   "nom": "Sogefiha Solic 1 & 2",
+   "commune": "Yopougon",
+   "lat": 5.3384,
+   "lon": -4.08242,
+   "pilote": false
+  },
+  {
+   "code": "sopim",
+   "nom": "Sopim",
+   "commune": "Yopougon",
+   "lat": 5.34384,
+   "lon": -4.06095,
+   "pilote": false
+  },
+  {
+   "code": "toit_vert",
+   "nom": "Toit vert",
+   "commune": "Yopougon",
+   "lat": 5.32106,
+   "lon": -4.1079,
+   "pilote": false
+  },
+  {
+   "code": "toits_rouges",
+   "nom": "Toits-Rouges",
+   "commune": "Yopougon",
+   "lat": 5.33132,
+   "lon": -4.055,
+   "pilote": false
+  },
+  {
+   "code": "wassakara",
+   "nom": "Wassakara",
+   "commune": "Yopougon",
+   "lat": 5.34811,
+   "lon": -4.06675,
+   "pilote": false
+  },
+  {
+   "code": "yao_sehi",
+   "nom": "Yao Séhi",
+   "commune": "Yopougon",
+   "lat": 5.33437,
+   "lon": -4.0746,
+   "pilote": false
+  },
+  {
+   "code": "yopougon",
+   "nom": "Yopougon",
+   "commune": "Yopougon",
+   "lat": 5.33519,
+   "lon": -4.07576,
+   "pilote": false
+  },
+  {
+   "code": "yopougon_sante",
+   "nom": "Yopougon-Santé",
+   "commune": "Yopougon",
+   "lat": 5.30855,
+   "lon": -4.04633,
+   "pilote": false
+  },
+  {
+   "code": "zone_industrielle",
+   "nom": "Zone Industrielle",
+   "commune": "Yopougon",
+   "lat": 5.37441,
+   "lon": -4.08454,
+   "pilote": false
+  }
+ ]
+}

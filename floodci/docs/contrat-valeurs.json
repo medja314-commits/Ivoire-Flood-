@@ -1,0 +1,155 @@
+{
+  "_note": "Valeurs autorisées du contrat INT01 (docs/contrat-int01.md). Lues par les tests de l'app Flutter et du tableau de bord React : si l'un s'écarte, ses tests échouent.",
+  "version": "0.2",
+  "collections": [
+    "signalements",
+    "ouvrages",
+    "vigilances",
+    "episodes",
+    "abris",
+    "zones",
+    "consignes",
+    "numeros_urgence",
+    "previsions",
+    "comptes",
+    "journal",
+    "capteurs",
+    "alertes"
+  ],
+  "type_signalement": [
+    "ouvrage",
+    "repere",
+    "situation",
+    "assistance"
+  ],
+  "statut_moderation": [
+    "en_attente",
+    "valide",
+    "rejete",
+    "fusionne"
+  ],
+  "type_ouvrage": [
+    "caniveau",
+    "dalot",
+    "canal",
+    "exutoire"
+  ],
+  "etat_ouvrage": [
+    "bouche",
+    "ordures",
+    "casse",
+    "bon"
+  ],
+  "statut_traitement": [
+    "signale",
+    "transmis",
+    "cure",
+    "verifie"
+  ],
+  "hauteur_classe": [
+    "cheville",
+    "genou",
+    "taille",
+    "poitrine",
+    "tete"
+  ],
+  "duree": [
+    "heures",
+    "jour",
+    "jours",
+    "inconnu"
+  ],
+  "date_precision": [
+    "jour",
+    "semaine"
+  ],
+  "type_situation": [
+    "eau_rue",
+    "eau_maison",
+    "route_coupee",
+    "debordement",
+    "glissement"
+  ],
+  "type_besoin": [
+    "evacuation",
+    "abri",
+    "eau",
+    "nourriture"
+  ],
+  "service": [
+    "gspm",
+    "onpc",
+    "mairie",
+    "samu",
+    "police"
+  ],
+  "suivi": [
+    "transmis",
+    "pris_en_charge",
+    "resolu"
+  ],
+  "niveau_vigilance": [
+    "jaune",
+    "orange",
+    "rouge"
+  ],
+  "role": [
+    "administrateur",
+    "moderateur",
+    "agent_collectivite",
+    "gestionnaire_site",
+    "service_partenaire"
+  ],
+  "phase_consigne": [
+    "avant",
+    "pendant",
+    "apres"
+  ],
+  "statut_capteur": [
+    "actif",
+    "muet",
+    "hors_service"
+  ],
+  "qualite_mesure": [
+    "valide",
+    "aberrante"
+  ],
+  "unite_mesure": [
+    "cm",
+    "mm"
+  ],
+  "origine_alerte": [
+    "capteur",
+    "seuil_pluie"
+  ],
+  "niveau_alerte": [
+    "alerte",
+    "critique"
+  ],
+  "statut_alerte": [
+    "a_valider",
+    "publiee",
+    "ecartee"
+  ],
+  "action_assistant": [
+    "urgence",
+    "abris",
+    "pluie",
+    "vigilance",
+    "signaler",
+    "conseils",
+    "carte"
+  ],
+  "champs_signalement": [
+    "id",
+    "type",
+    "details",
+    "position",
+    "zone_id",
+    "cree_le",
+    "appareil",
+    "photo",
+    "statut",
+    "confirmations"
+  ]
+}
