@@ -59,6 +59,3 @@ app.*.map.json
 *.jks
 /android/key.properties
 /android/local.properties
-# Outils locaux
-.claude/
-skills-lock.json
